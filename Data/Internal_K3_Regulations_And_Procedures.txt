@@ -1,0 +1,159 @@
+================================================================================
+DOCUMENT: INTERNAL K3 REGULATIONS AND PROCEDURES
+INSTITUTION: PPKD JAKARTA BARAT
+REFERENCE YEAR: 2026
+SOURCE: Sub-Division of Administration & K3 Development Team of PPKD Jakarta Barat
+================================================================================
+
+This document contains mandatory safety standards for instructors, trainees, employees, and visitors within the PPKD Jakarta Barat environment.
+
+================================================================================
+CATEGORY 1: K3 FOR AUTOMOTIVE ENGINEERING CLASS
+================================================================================
+
+HAZARD: Slipping on oil, being crushed by engine components, exposure to carbon monoxide gas, burns from hot engines.
+REQUIRED PPE: Workwear (coverall), safety shoes with rubber soles, safety goggles.
+
+SAFE WORK PROCEDURES:
+1. Clean up oil, grease, or brake fluid spills on the floor within a maximum of 5 minutes to prevent slipping hazards.
+2. Use an official hydraulic jack stand when performing repairs under a vehicle. It is prohibited to rely solely on a bottle jack.
+3. Turn on the automotive workshop exhaust fan system when starting a vehicle engine to remove toxic gases.
+4. Disconnect the vehicle battery connection before performing repairs on the electrical system.
+
+================================================================================
+CATEGORY 2: K3 FOR REFRIGERATION ENGINEERING CLASS (AC)
+================================================================================
+
+HAZARD: Electric shock, refrigerant gas leakage, falling from height, burns from pipe welding.
+REQUIRED PPE: Electrical insulating gloves, anti-static safety shoes, body harness (for outdoor unit installation).
+
+SAFE WORK PROCEDURES:
+1. Use a test pen to check the electrical voltage on AC cables before touching internal components.
+2. Ensure refrigerant cylinders are stored in an upright position and secured in a well-ventilated area.
+3. Use an aluminum folding ladder that has rubber safety pads on the bottom of the legs.
+4. Install a face shield when performing brazing (welding) on copper AC pipes.
+
+================================================================================
+CATEGORY 3: K3 FOR DATA MANAGEMENT SCIENCE CLASS
+================================================================================
+
+HAZARD: Spinal injury (ergonomic), eye strain, tripping over messy electrical cables.
+REQUIRED PPE: No specific physical PPE. Focus on ergonomic work tools.
+
+SAFE WORK PROCEDURES:
+1. Adjust sitting position with a back angle of 90 to 100 degrees on the provided chair.
+2. Apply the 20-20-20 rule: Every 20 minutes of staring at a computer screen, shift your gaze 20 feet (6 meters) away for 20 seconds.
+3. Bundle all computer, monitor, and printer cables using cable ties so they do not cross walkways.
+4. Maintain a viewing distance between the eyes and the monitor screen of at least 50 centimeters.
+
+================================================================================
+CATEGORY 4: K3 FOR HOSPITALITY CLASS
+================================================================================
+
+HAZARD: Burns from stoves, cuts from kitchen knives, slipping on wet floors, muscle injury from lifting luggage.
+REQUIRED PPE: Thick fabric apron, heat-resistant gloves (especially for kitchen area), slip-resistant shoes.
+
+SAFE WORK PROCEDURES:
+1. Place a "Wet Floor" warning sign when cleaning corridor or kitchen floors.
+2. Point the knife blade away from your body when cutting food ingredients.
+3. Use the lifting technique by squatting and relying on leg strength, not back strength.
+4. Ensure the kitchen gas cylinder regulator valve is tightly closed after each cooking class session ends.
+
+================================================================================
+CATEGORY 5: K3 FOR FASHION DESIGN CLASS
+================================================================================
+
+HAZARD: Fingers pricked by sewing machine needles, burns from steam irons, electric shock from leaking sewing machine current.
+REQUIRED PPE: Rubber footwear (mandatory when operating electric sewing machines), thimble (finger protector).
+
+SAFE WORK PROCEDURES:
+1. Install a needle guard on the sewing machine before pressing the electric foot pedal.
+2. Unplug the iron's power cord immediately after use. Do not leave the iron on unattended.
+3. Store scissors, pins, and seam rippers in a designated toolbox after class ends. It is prohibited to leave needles scattered on tables.
+4. Turn off the sewing machine power switch before replacing a broken needle.
+
+================================================================================
+CATEGORY 6: K3 FOR DIGITAL MARKETING CLASS
+================================================================================
+
+HAZARD: Eye strain from blue light exposure, neck muscle tension, electric shock from damaged power outlets.
+REQUIRED PPE: Anti-radiation glasses (optional/recommended).
+
+SAFE WORK PROCEDURES:
+1. Adjust computer screen brightness to a maximum of 70% to prevent retinal damage.
+2. It is prohibited to plug more than 3 power plugs into a single wall outlet to prevent short circuits.
+3. Perform hand and neck muscle stretches for 2 minutes every 2 hours of study time.
+4. Keep drinking glasses or mineral water away from computer desks to avoid the risk of liquid spills on electronic devices.
+
+================================================================================
+CATEGORY 7: K3 FOR ENGLISH LANGUAGE CLASS
+================================================================================
+
+HAZARD: Tripping over projector cables, hearing damage from excessively loud speakers.
+REQUIRED PPE: No specific physical PPE.
+
+SAFE WORK PROCEDURES:
+1. Cover projector cables crossing the classroom floor using black rubber duct tape.
+2. Set the audio listening speaker volume to a maximum of 75 decibels to ensure hearing safety for participants.
+3. Ensure the classroom AC setting is at 22 to 24 degrees Celsius for respiratory comfort.
+4. Arrange classroom tables and chairs to leave a minimum gap of 1 meter for evacuation pathways.
+
+================================================================================
+CATEGORY 8: K3 FOR WELDING CLASS
+================================================================================
+
+HAZARD: Blindness from ultraviolet/infrared rays, burns from welding sparks, poisoning from metal chemical fumes.
+REQUIRED PPE: Automatic welding helmet (shade 10-11), long leather gloves, leather chest apron, N95 respirator mask.
+
+SAFE WORK PROCEDURES:
+1. Check the function of the local exhaust ventilation system before starting the welding process.
+2. Clear the area within a 3-meter radius of the welding table from flammable materials such as paper, cloth, or oil.
+3. Use special pliers to hold metal that has just been welded. It is prohibited to touch hot metal directly with hands even when wearing gloves.
+4. Install dark green welding curtains around the work table so that welding light does not dazzle others outside the area.
+
+================================================================================
+CATEGORY 9: K3 FOR OFFICE EMPLOYEES AND STAFF
+================================================================================
+
+HAZARD: Tripping on stairs, work stress, physical fatigue, injury from falling archive documents.
+REQUIRED PPE: Formal flat work shoes (no extreme high heels).
+
+SAFE WORK PROCEDURES:
+1. Use the handrail when walking up or down using the PPKD building stairs. It is required not to play with mobile phones on the stairs.
+2. Store heavy document files on the lowest shelf of the cabinet to prevent cabinets from toppling or documents from falling on heads.
+3. Turn off all room computers, office AC units, and room lights before locking the door when leaving work.
+4. Report immediately to the administration division if you find peeling wall cables or flickering damaged room lights.
+
+================================================================================
+CATEGORY 10: EMERGENCY PROCEDURES FOR PPKD JAKARTA BARAT
+================================================================================
+
+A. FIRE EMERGENCY PROCEDURES
+
+1. If you see a small fire, take the nearest Fire Extinguisher (APAR), pull the safety pin, aim at the fire source, and spray.
+2. If the fire grows larger, press the nearest emergency alarm button (break glass) immediately.
+3. Evacuate all people inside the room using the building's emergency stairs. It is prohibited to use the elevator during a fire.
+4. Walk in a crouched position if the room is filled with thick smoke.
+5. Gather at the Assembly Point area in the front yard of the PPKD Jakarta Barat building.
+
+-------------------------------------------------------------------------------
+
+B. EARTHQUAKE EMERGENCY PROCEDURES
+
+1. Apply the method: Drop (Crouch down), Cover (Protect your head), Hold On (Hold onto the legs of a sturdy table).
+2. Keep your body away from glass windows, tall cabinets, and hanging lamps.
+3. After the earthquake shaking stops, walk in an orderly manner out of the building towards the open yard through the green evacuation route.
+4. It is prohibited to run and overtake each other on the emergency stairs to prevent the risk of falling and being trampled.
+
+-------------------------------------------------------------------------------
+
+C. MEDICAL WORK ACCIDENT EMERGENCY PROCEDURES
+
+1. Move the victim to a safe area if the incident location is still dangerous (e.g., near live electrical cables).
+2. Call the PPKD Jakarta Barat First Aid Team or medical personnel in the UKS Room immediately.
+3. Press the external wound using a clean cloth if the victim experiences severe bleeding.
+4. Contact the emergency ambulance or nearest hospital number if the victim experiences fainting or a fracture injury.
+
+================================================================================
+END OF DOCUMENT
+================================================================================
